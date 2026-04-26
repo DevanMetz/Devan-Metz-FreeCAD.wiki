@@ -50,8 +50,8 @@ Open the `VarSet` in the FreeCAD model tree to edit any of these — the geometr
 The `.3mf` file is ready to slice in [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/), [Bambu Studio](https://bambulab.com/en/download/studio), [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer), or [Cura](https://ultimaker.com/software/ultimaker-cura/).
 
 **Recommended:**
-- Print orientation: back face down (the face with the magnet pockets) — gives clean magnet seats and avoids supports.
-- Magnets: 6 mm × 2 mm neodymium discs press-fit into the four pockets. A drop of CA glue keeps them in place.
+- **Print orientation:** bottom (closed) face down. Open top faces up — no supports needed anywhere on the part.
+- **Magnets:** four 6 × 2 mm neodymium discs press-fit into the back-face pockets. In testing, this was *just barely* enough hold strength to support two full-size dry erase markers without slipping. For anything heavier, increase `MagDiameter` / `MagThickness` and use stronger magnets (or add a fifth/sixth pocket).
 
 ---
 
