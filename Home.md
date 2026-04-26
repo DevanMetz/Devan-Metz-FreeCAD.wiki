@@ -10,7 +10,7 @@ A gallery of my parametric 3D models built in [FreeCAD](https://www.freecad.org/
 
 | Preview | Model | Description |
 |:---:|---|---|
-| <img src="images/fridge-cup.png" width="180" /> | **[Fridge Cup](Fridge-Cup)** | A slim trapezoidal cup with magnet pockets, designed to fit neatly in a fridge door. Fully parametric. |
+| <img src="images/fridge-cup.png" width="180" /> | **[Fridge Cup](Fridge-Cup)** | A magnet-mounted holder that sticks to the side of your fridge like an oversized fridge magnet. Fully parametric. |
 
 ---
 
